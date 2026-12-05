@@ -1,0 +1,10 @@
+교재 세 권으로 이어지는 코딩
+
+브릭싱크가 자체 개발한 교재 3종입니다.
+Level 1  LEGO와 Fortnite로 만드는 코딩 세상
+Level 2  LEGO와 UEFN으로 만드는 코딩 세상
+Level 3  UEFN 실전가이드 book
+
+책상 위 대관람차를 블록으로 코딩하면 LEGO Fortnite 화면 속 대관람차와 실시간으로 이어집니다.
+
+#브릭싱크 #코딩교재 #UEFN #블록코딩 #대관람차 #STEAM교육

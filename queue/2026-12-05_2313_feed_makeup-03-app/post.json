@@ -1,0 +1,9 @@
+{
+ "id": "2026-12-05_2313_feed_makeup-03-app",
+ "type": "feed",
+ "scheduled_at": "2026-12-05T23:13:00+09:00",
+ "images": [
+  "feed.jpg"
+ ],
+ "caption_file": "caption.txt"
+}

@@ -59,9 +59,13 @@ def main():
             if not f.exists():
                 errors.append(f"{pid}: missing image {name}")
                 continue
-            with Image.open(f) as im:
-                if im.format != "JPEG" or im.size != SIZES[spec["type"]]:
-                    errors.append(f"{pid}/{name}: expected JPEG {SIZES[spec['type']]}, got {im.format} {im.size}")
+            if spec["type"] == "story" and f.suffix.lower() == ".mp4":
+                if f.read_bytes()[4:8] != b"ftyp":
+                    errors.append(f"{pid}/{name}: not an MP4 file")
+            else:
+                with Image.open(f) as im:
+                    if im.format != "JPEG" or im.size != SIZES[spec["type"]]:
+                        errors.append(f"{pid}/{name}: expected JPEG {SIZES[spec['type']]}, got {im.format} {im.size}")
             if f.stat().st_size > 8 * 1024 * 1024:
                 errors.append(f"{pid}/{name}: larger than 8 MB")
         if spec["type"] == "feed":

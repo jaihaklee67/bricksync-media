@@ -1,0 +1,9 @@
+{
+ "id": "2026-12-05_2349_feed_makeup-15-four-skills",
+ "type": "feed",
+ "scheduled_at": "2026-12-05T23:49:00+09:00",
+ "images": [
+  "feed.jpg"
+ ],
+ "caption_file": "caption.txt"
+}

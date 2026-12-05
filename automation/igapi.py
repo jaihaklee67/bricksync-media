@@ -58,17 +58,18 @@ class IG:
     @staticmethod
     def check_url(url):
         req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+        expected = "video/mp4" if url.lower().endswith(".mp4") else "image/jpeg"
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 ctype = r.headers.get("Content-Type", "")
-                return r.status == 200 and ctype.startswith("image/jpeg"), f"{r.status} {ctype}"
+                return r.status == 200 and ctype.startswith(expected), f"{r.status} {ctype}"
         except urllib.error.HTTPError as e:
             return False, f"HTTP {e.code}"
         except Exception as e:  # network trouble: treat as not ready
             return False, f"{type(e).__name__}"
 
-    def _wait(self, cid, label):
-        for _ in range(40):
+    def _wait(self, cid, label, tries=40):
+        for _ in range(tries):
             st = self.api("GET", cid, {"fields": "status_code,status"})
             if st.get("status_code") == "FINISHED":
                 return
@@ -93,8 +94,10 @@ class IG:
         return self._publish(cid)
 
     def publish_story(self, url):
-        cid = self.api("POST", f"{self.user_id}/media", {"image_url": url, "media_type": "STORIES"})["id"]
-        self._wait(cid, "story")
+        video = url.lower().endswith(".mp4")
+        key = "video_url" if video else "image_url"
+        cid = self.api("POST", f"{self.user_id}/media", {key: url, "media_type": "STORIES"})["id"]
+        self._wait(cid, "story", tries=100 if video else 40)  # video containers take longer to process
         return self._publish(cid)
 
     def _publish(self, cid):
