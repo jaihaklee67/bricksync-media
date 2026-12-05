@@ -1,5 +1,5 @@
 {
- "status": "publishing",
- "started_at": "2026-12-05T14:45:58+00:00",
+ "status": "failed",
+ "error": "HTTP 403 on 18136734247823894: {\"error\":{\"message\":\"Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"error_subcode\":1349210,\"error_user_title\":\"\\uc0ac\\uc6a9 \\uc81c\\ud55c \\ucd08\\uacfc\",\"error_user_msg\":\"\\uac00\\uc838\\uc624\\ub824\\ub294 \\ub178\\ub4dc\\uc758 \\uc0ac\\u",
  "scheduled_at": "2026-12-05T23:45:53+09:00"
 }
