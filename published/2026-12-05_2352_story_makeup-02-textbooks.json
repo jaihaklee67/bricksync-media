@@ -1,5 +1,8 @@
 {
- "status": "publishing",
- "started_at": "2026-12-05T14:41:10+00:00",
- "scheduled_at": "2026-12-05T23:40:53+09:00"
+ "status": "published",
+ "scheduled_at": "2026-12-05T23:40:53+09:00",
+ "published_at": "2026-12-05T14:41:38+0000",
+ "media_id": "17958229845039308",
+ "permalink": "https://www.instagram.com/stories/brick_sync/4045503977721447880",
+ "type": "story"
 }
