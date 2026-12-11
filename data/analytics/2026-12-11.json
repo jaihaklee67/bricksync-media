@@ -1,0 +1,494 @@
+{
+ "collected_at": "2026-12-11T15:44:51+09:00",
+ "account": {
+  "username": "brick_sync",
+  "followers_count": 120,
+  "follows_count": 9,
+  "media_count": 49,
+  "id": "29683675004552603"
+ },
+ "insights_available": true,
+ "posts": [
+  {
+   "id": "18113929057912579",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgrhlExks7q/",
+   "timestamp": "2026-12-08T08:00:10+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "🎮 화면 속 섬이 현실의 블록과 함께 움직인다면?",
+   "insights": {
+    "reach": 19,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 35
+   }
+  },
+  {
+   "id": "18034396178872124",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/Dgkgxv7EYyJ/",
+   "timestamp": "2026-12-05T14:38:29+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "목소리와 손짓으로 3D 월드를 만들어요",
+   "insights": {
+    "reach": 31,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 67
+   }
+  },
+  {
+   "id": "17998700577106891",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/Dgkgo-eERqU/",
+   "timestamp": "2026-12-05T14:37:15+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "기관 무료 체험수업",
+   "insights": {
+    "reach": 34,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 64
+   }
+  },
+  {
+   "id": "18172831951486882",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgkggDbEckD/",
+   "timestamp": "2026-12-05T14:36:02+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "아이콘 블록일까, 워드 블록일까?",
+   "insights": {
+    "reach": 18,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 28
+   }
+  },
+  {
+   "id": "18192447385420881",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgkgOYxkcC9/",
+   "timestamp": "2026-12-05T14:33:37+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "마이크에 외치면 그네가 움직여요",
+   "insights": {
+    "reach": 22,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 37
+   }
+  },
+  {
+   "id": "18042317753653281",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/Dgkf-RJkZGE/",
+   "timestamp": "2026-12-05T14:31:25+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "글을 몰라도 그림 블록으로",
+   "insights": {
+    "reach": 20,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 31
+   }
+  },
+  {
+   "id": "18138573061775908",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgkfmrFEUmJ/",
+   "timestamp": "2026-12-05T14:28:12+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "몬스터를 보여주면 경보가 켜져요",
+   "insights": {
+    "reach": 20,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 31
+   }
+  },
+  {
+   "id": "18104823137428678",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgkfV-ckV_t/",
+   "timestamp": "2026-12-05T14:25:58+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "4칸 가고 오른쪽, 다시 2칸 전진!",
+   "insights": {
+    "reach": 22,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 31
+   }
+  },
+  {
+   "id": "17984959776132295",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/Dgke-BWEa-6/",
+   "timestamp": "2026-12-05T14:22:42+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "학교와 기관으로 찾아갑니다",
+   "insights": {
+    "reach": 21,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 29
+   }
+  },
+  {
+   "id": "18103242128434294",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgkeyOeEokL/",
+   "timestamp": "2026-12-05T14:21:05+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "📦 직접 조립 코딩수업, 부품 상자를 여는 순간부터 시작돼요",
+   "insights": {
+    "reach": 24,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 41
+   }
+  },
+  {
+   "id": "18140350348639483",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgkeobOEg2r/",
+   "timestamp": "2026-12-05T14:19:45+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "🧱 현실 레고와 가상세계 오브젝트가 같은 코드로 움직인다면?",
+   "insights": {
+    "reach": 22,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 1,
+    "views": 38
+   }
+  },
+  {
+   "id": "17909653047656123",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgkemCJkacO/",
+   "timestamp": "2026-12-05T14:19:26+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "5일 캠프에서 만나는 8가지 미션",
+   "insights": {
+    "reach": 13,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 22
+   }
+  },
+  {
+   "id": "18137767552874886",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgkeeCOEruV/",
+   "timestamp": "2026-12-05T14:18:19+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "💻 블록을 연결했더니 레고 스파이크가 직접 움직인다면?",
+   "insights": {
+    "reach": 20,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 34
+   }
+  },
+  {
+   "id": "18027366347713081",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgkeOhPEb7A/",
+   "timestamp": "2026-12-05T14:16:10+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "섬에서 황금 동전 8개를 모아요",
+   "insights": {
+    "reach": 13,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 23
+   }
+  },
+  {
+   "id": "18495278839129856",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/Dgkd-Vgkctj/",
+   "timestamp": "2026-12-05T14:13:57+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "미션을 고르면 바로 코딩 시작",
+   "insights": {
+    "reach": 12,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 19
+   }
+  },
+  {
+   "id": "18119867231029615",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgkdmVvkTqa/",
+   "timestamp": "2026-12-05T14:10:44+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "교재 세 권으로 이어지는 코딩",
+   "insights": {
+    "reach": 50,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 2,
+    "views": 91
+   }
+  },
+  {
+   "id": "18131299804903668",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgkdOzgkXdP/",
+   "timestamp": "2026-12-05T14:07:27+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "caption_head": "수업 전, 이것부터 물어보세요",
+   "insights": {
+    "reach": 16,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "views": 23
+   }
+  },
+  {
+   "id": "18095890418696065",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgbUHrQEidy/",
+   "timestamp": "2026-12-02T00:54:37+0000",
+   "like_count": 4,
+   "comments_count": 0,
+   "caption_head": "🎡 직접 만든 대관람차를 코딩으로 움직여 봐요!",
+   "insights": {
+    "reach": 71,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 6,
+    "views": 145
+   }
+  },
+  {
+   "id": "18009921060008245",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgafylVh_Hh/",
+   "timestamp": "2026-12-01T17:17:25+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "caption_head": "🧱 내가 만든 레고가 메타버스 속에서도 움직인다면?",
+   "insights": {
+    "reach": 33,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "views": 56
+   }
+  },
+  {
+   "id": "18085821488721886",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgMDib1J6RC/",
+   "timestamp": "2026-11-26T02:41:23+0000",
+   "like_count": 3,
+   "comments_count": 0,
+   "caption_head": "🧩 작은 브릭에서 시작된 무한한 상상력!",
+   "insights": {
+    "reach": 173,
+    "saved": 4,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 201
+   }
+  },
+  {
+   "id": "18117401221844204",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgMDI4jvWj5/",
+   "timestamp": "2026-11-26T02:37:40+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "caption_head": "🌈 내가 만든 레고가 디지털 세상으로!",
+   "insights": {
+    "reach": 105,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 4,
+    "views": 183
+   }
+  },
+  {
+   "id": "17893642935617065",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DfOXkBqD7ke/",
+   "timestamp": "2026-11-02T03:43:11+0000",
+   "like_count": 4,
+   "comments_count": 0,
+   "caption_head": "✨무료 체험학습 제공해드려요!✨ ",
+   "insights": {
+    "reach": 131,
+    "saved": 3,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 224
+   }
+  },
+  {
+   "id": "18115928822518960",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfBfhkvvVkB/",
+   "timestamp": "2026-10-28T03:42:54+0000",
+   "like_count": 4,
+   "comments_count": 0,
+   "caption_head": "유치원·영어유치원·초등학교·영어학원 담당자님께 💌",
+   "insights": {
+    "reach": 301,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 6,
+    "views": 360
+   }
+  },
+  {
+   "id": "18146698960583275",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/De5i-_OjmQW/",
+   "timestamp": "2026-10-25T01:39:00+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "caption_head": "레고와 포트나이트가 동시에 움직이는 AI 레슨 🙌",
+   "insights": {
+    "reach": 249,
+    "saved": 2,
+    "shares": 1,
+    "total_interactions": 5,
+    "views": 449
+   }
+  },
+  {
+   "id": "17913315159542165",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/De4MF2ekmUS/",
+   "timestamp": "2026-10-24T12:59:42+0000",
+   "like_count": 3,
+   "comments_count": 0,
+   "caption_head": "내가 만든 레고가 포트나이트 속에서 움직인다면? 🧱🎮",
+   "insights": {
+    "reach": 235,
+    "saved": 2,
+    "shares": 3,
+    "total_interactions": 8,
+    "views": 406
+   }
+  },
+  {
+   "id": "18105834176212406",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dd5yNg3pZ1a/",
+   "timestamp": "2026-09-30T07:21:22+0000",
+   "like_count": 3,
+   "comments_count": 0,
+   "caption_head": "🐮 \"Let's help the animals!\" 🐑",
+   "insights": {
+    "reach": 316,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "views": 328
+   }
+  },
+  {
+   "id": "18341679328252605",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DdjZThHj5C6/",
+   "timestamp": "2026-09-21T14:39:40+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "caption_head": "🏕️ AI 에듀테크 기업, BrickSync",
+   "insights": {
+    "reach": 135,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "views": 206
+   }
+  },
+  {
+   "id": "18148546147505018",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DdjY4jUD4PK/",
+   "timestamp": "2026-09-21T14:35:59+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "caption_head": "🏰 AI 에듀테크 기업, BrickSync",
+   "insights": {
+    "reach": 119,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 4,
+    "views": 225
+   }
+  },
+  {
+   "id": "18114850724008288",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DdVGrTbD1-I/",
+   "timestamp": "2026-09-16T01:27:31+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "caption_head": "📋 BrickSync 교육만의 VALUE✨",
+   "insights": {
+    "reach": 98,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 3,
+    "views": 185
+   }
+  },
+  {
+   "id": "17990220054020749",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DdVGGckD9Yk/",
+   "timestamp": "2026-09-16T01:22:29+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "caption_head": "🏰 AI 에듀테크 기업, BrickSync",
+   "insights": {
+    "reach": 83,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "views": 128
+   }
+  }
+ ],
+ "stories": []
+}
